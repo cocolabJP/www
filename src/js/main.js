@@ -6,8 +6,8 @@ const $ = (id) => {
 }
 
 const SLIDE_ITEMS = [
+  {"img": "202611_StepBy", "url": "https://note.com/yukimat/n/n0a9c4e116084?magazine_key=m8dc0c6036545"},
   {"img": "202609_ipsjKansai-award", "url": "https://cocolabjp.tumblr.com/post/833634891497357312"},
-  {"img": "202610_StepBy", "url": "https://cocolabjp.tumblr.com/post/831765171890503680"},
   {"img": "202609_Journal2026summer", "url": "https://cocolabjp.tumblr.com/post/828081274910638080"},
   {"img": "202605_MayConfAward", "url": "https://cocolabjp.tumblr.com/post/817543046213304320"},
   {"img": "202603_ABC2026", "url": "https://cocolabjp.tumblr.com/post/810986050940977152"},
