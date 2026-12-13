@@ -70,6 +70,7 @@
       <ul>
         <li @click="scrollToH3('2026')">2026年度
           <ul>
+            <li @click.stop="scrollToH4('2026-m')">特集・解説</li>
             <li @click.stop="scrollToH4('2026-j')">論文誌・ジャーナル</li>
             <li @click.stop="scrollToH4('2026-i')">国際会議</li>
             <li @click.stop="scrollToH4('2026-d')">国内研究会</li>
@@ -117,6 +118,17 @@
     <article>
       <section id="2026">
         <h3><span>2026年度</span></h3>
+        <div id="2026-m">
+          <h4>特集・解説</h4>
+          <ol class="publication">
+            <li class="ref-item">
+              <p><span class="author">松田裕貴</span>:
+                <span class="title">“キャリアを振り返り・発信するための業績データ活用術,”</span>
+                実験医学 2027年1月号, Vol.45, No.1, 羊土社, 2026.</p>
+              <ul><li><a href="https://www.yodosha.co.jp/jikkenigaku/book/9784758126113/index.html">出版社サイト</a></li></ul>
+            </li>
+          </ol>
+        </div>
         <div id="2026-j">
           <h4>論文誌・ジャーナル</h4>
           <ol class="publication">
